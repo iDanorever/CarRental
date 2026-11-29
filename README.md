@@ -1,4 +1,4 @@
-# CarRental FullStack (API .NET + MySQL + Next.js)
+# CarRental  (API .NET + MySQL + Next.js)
 
 Proyecto de alquiler de vehículos desarrollado con una API REST en **.NET** (sin Entity Framework, usando `MySqlConnector` directamente sobre **MySQL** en XAMPP) y un frontend en **Next.js** con **shadcn/ui** (`login-03` y `table`).
 
