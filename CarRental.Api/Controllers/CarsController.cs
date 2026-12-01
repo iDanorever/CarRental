@@ -43,4 +43,24 @@ public class CarsController : ControllerBase
         dto.Id = id;
         return CreatedAtAction(nameof(GetCar), new { id = dto.Id }, dto);
     }
+
+    [HttpPut("{id:int}")]
+    public async Task<IActionResult> UpdateCar(int id, [FromBody] CarDto dto)
+    {
+        int minAllowedYear = DateTime.UtcNow.Year - 5;
+        if (dto.Year < minAllowedYear || dto.Year > DateTime.UtcNow.Year + 1)
+            return BadRequest($"El vehículo no puede tener más de 5 años de antigüedad (año mínimo: {minAllowedYear}).");
+
+        var updated = await _repository.UpdateCarAsync(id, dto);
+        if (!updated) return NotFound();
+        return NoContent();
+    }
+
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> DeleteCar(int id)
+    {
+        var deleted = await _repository.DeleteCarAsync(id);
+        if (!deleted) return NotFound();
+        return NoContent();
+    }
 }
