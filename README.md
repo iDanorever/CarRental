@@ -94,3 +94,11 @@ npm run dev
 Abre ```http://localhost:3000``` en tu navegador.
 
 Inicia sesión y verifica la redirección a ```http://localhost:3000/vehicles``` con la tabla de vehículos cargada desde la API.
+
+## 4. Ver Contenido del Proyecto (Back & Front)
+una vez iniciado los 2 backend como fronted, iniciar con el login, puedes registrar como nuevo usuario pero tambien iniciar y ver el contenido:
+```
+alice@test.com          |   bob@test.com
+
+contraseña: 123456      |   123456
+```
