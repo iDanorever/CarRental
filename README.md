@@ -2,6 +2,9 @@
 
 <img src="https://github.com/iDanorever/CarRental/blob/ca2c714ae57fa4af36eda16d12b40a69b36c3e41/Captura%20de%20pantalla%202026-11-30%20203235.png" alt="Descripción de la imagen" width="500">
 <img src="https://github.com/iDanorever/CarRental/blob/ca2c714ae57fa4af36eda16d12b40a69b36c3e41/Captura%20de%20pantalla%202026-11-30%20203257.png" alt="Descripción de la imagen" width="500">
+<img src="https://github.com/iDanorever/CarRental/blob/31006a8997c02ac2991e7e5b4c669d35b5871cbd/Captura%20de%20pantalla%202026-11-30%20203336.png" alt="Descripción de la imagen" width="500">
+<img src="https://github.com/iDanorever/CarRental/blob/31006a8997c02ac2991e7e5b4c669d35b5871cbd/Captura%20de%20pantalla%202026-11-30%20203403.png" alt="Descripción de la imagen" width="500">
+<img src="https://github.com/iDanorever/CarRental/blob/31006a8997c02ac2991e7e5b4c669d35b5871cbd/Captura%20de%20pantalla%202026-11-30%20203426.png" alt="Descripción de la imagen" width="500">
 
 Proyecto de alquiler de vehículos desarrollado con una API REST en **.NET** (sin Entity Framework, usando `MySqlConnector` directamente sobre **MySQL** en XAMPP) y un frontend en **Next.js** con **shadcn/ui** (`login-03` y `table`).
 
